@@ -1,6 +1,6 @@
 // src/main.ts
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
-import { AppModule } frapp.componentom './app/';
+import { AppComponent } from './app/app.component';
 
-platformBrowserDynamic().bootstrapModule(AppModule)
-  .catch(err => console.error(err));
+platformBrowserDynamic().bootstrapModule(AppComponent)
+  .catch((err: any) => console.error(err));
