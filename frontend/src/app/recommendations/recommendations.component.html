@@ -1,0 +1,17 @@
+<div id="recommendations-container">
+  <h2>Recommandations</h2>
+  <ul>
+    <li *ngFor="let rec of recommendations">
+      <strong>{{ rec.studentName }}</strong> → {{ rec.offerTitle }}
+      <button (click)="updateRecommendation(rec.id, rec)">Modifier</button>
+      <button (click)="deleteRecommendation(rec.id)">Supprimer</button>
+    </li>
+  </ul>
+
+  <h3>Ajouter une recommandation</h3>
+  <form #recForm="ngForm" (ngSubmit)="addRecommendation({ studentId: studentInput.value, offerId: offerInput.value })">
+    <input type="text" placeholder="ID Étudiant" #studentInput required>
+    <input type="text" placeholder="ID Offre" #offerInput required>
+    <button type="submit">Ajouter</button>
+  </form>
+</div>

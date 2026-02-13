@@ -1,0 +1,11 @@
+<div id="offers-container">
+  <h2>Liste des offres</h2>
+  <ul>
+    <!-- Boucle sur les offres et affiche-les -->
+    <li *ngFor="let offer of offers">
+      <strong>{{ offer.title }}</strong> - {{ offer.company }}
+      <button (click)="updateOffer(offer.id, offer)">Modifier</button>
+      <button (click)="deleteOffer(offer.id)">Supprimer</button>
+    </li>
+  </ul>
+</div>
